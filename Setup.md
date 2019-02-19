@@ -3,7 +3,7 @@
 
 ***
 
-![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/IntelliJHome.png)
+![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/images/IntelliJHome.png)
 
 ***
 
@@ -14,7 +14,7 @@
 5. Click "yes" when asked if you want to open file
 
 ***
-![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/Checkout%20from%20Version%20Control.png)
+![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/images/Checkout%20from%20Version%20Control.png)
 ***
 
 
@@ -22,7 +22,7 @@
 
 ***
 
-![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/Initial%20Project%20Setup.png)
+![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/images/Initial%20Project%20Setup.png)
 
 ***
 
@@ -34,7 +34,7 @@
 9. Click the Project tab on the left side of IntelliJ
 
 ***
-![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/Project%20Tab.png)
+![](https://github.com/DurhamAcademy/FRC2019/blob/Wiki-updates/images/Project%20Tab.png)
 
 ***
 
