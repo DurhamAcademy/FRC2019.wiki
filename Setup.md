@@ -1,4 +1,4 @@
-1. **Install IntelliJ 2018.3 or greater and install Java 11 JDK**
+1. **Install IntelliJ 2018.3 or greater and install Java 11 JDK (Java 8 isn't enough)**
 2. When first opening IntelliJ, you should see a window like this: 
 
 ***
