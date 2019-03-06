@@ -6,5 +6,5 @@
 | "who would win: 4 775s outputting 1300W or one large boi number" | Tanner | 2/14/2019 9:12pm |
 | "you gotta have the scouting server offsite at the hotel in case the venue catches on fire. who cares if the competition is cancelled, we still have our precious data!" | Trevor | 3/2/2019 5:28pm |
 | "its waaaaaaay too much fun to guess nuclear power plant passwords" | Zach | 3/3/2019 8:43pm |
-| "REEEEEE Reeeee Rreee Teee E We We | Tanner | 3/4/2019 9:02pm |
+| "REEEEEE Reeeee Rreee Teee E We We" | Tanner | 3/4/2019 9:02pm |
 | "machinery is just fancy decor :hyperthonking:" | Trevor | 3/4/2019 9:10pm |
