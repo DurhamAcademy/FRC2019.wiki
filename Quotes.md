@@ -8,3 +8,4 @@
 | "its waaaaaaay too much fun to guess nuclear power plant passwords" | Zach | 3/3/2019 8:43pm |
 | "REEEEEE Reeeee Rreee Teee E We We" | Tanner | 3/4/2019 9:02pm |
 | "machinery is just fancy decor :hyperthonking:" | Trevor | 3/4/2019 9:10pm |
+| "yall ever just hold the stick at the perfect point to compensate for gravity" | Trevor | 3/21/2019 8:51am |
