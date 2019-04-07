@@ -10,3 +10,4 @@
 | "machinery is just fancy decor :hyperthonking:" | Trevor | 3/4/2019 9:10pm |
 | "am I a madlad for uhhhhh learning DabView™" | Zach | 3/14/2019 11:10pm |
 | "yall ever just hold the stick at the perfect point to compensate for gravity" | Trevor | 3/21/2019 8:51am |
+| "anything more than like a single pixel is HD" | Trevor | 4/7/2019 12:36am |
